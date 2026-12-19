@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ლევან თავდგირიძე — პორტფოლიო</title>
+  <meta name="description" content="ლევან თავდგირიძის პორტფოლიო: რობოტიკა, AI და 3D დიზაინი. ბათუმი.">
+  <meta name="theme-color" content="#0a0e0a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a0e0a'/%3E%3Cpath d='M8 9l7 7-7 7M17 23h8' fill='none' stroke='%2300ff41' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+Georgian:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- „შესავსები“ კომენტარები აჩვენებს, სად უნდა დაამატო შენი ინფორმაცია -->
+
+<a class="skip-link" href="#home">შიგთავსზე გადასვლა</a>
+<canvas id="matrix" aria-hidden="true"></canvas>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="nav-logo" href="#home">levan.tavdgiridze</a>
+    <button class="format-btn" id="to-phone" type="button" aria-label="ტელეფონის ფორმატზე გადართვა" hidden>ტელეფონი</button>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">მენიუ</button>
+    <nav class="nav-links" id="nav-links" aria-label="მთავარი ნავიგაცია">
+      <a href="#home">~/მთავარი</a>
+      <a href="#about">~/შესახებ</a>
+      <a href="#projects">~/ნამუშევრები</a>
+      <a href="#skills">~/უნარები</a>
+      <a href="#contact">~/კონტაქტი</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- მთავარი -->
+  <section id="home" class="terminal hero">
+    <div class="term-header" aria-hidden="true">
+      <div class="term-dots"><span></span><span></span><span></span></div>
+      <div class="term-title">levan@portfolio: ~</div>
+    </div>
+    <div class="term-body">
+      <p class="prompt" aria-hidden="true">$ whoami</p>
+      <h1>ლევან თავდგირიძე</h1>
+      <!-- მონაცვლეობითი ფრაზები იცვლება script.js-ში (PHRASES) -->
+      <p class="subtitle" aria-hidden="true"><span id="role">DIY რობოტიკის მოყვარული</span><span class="cursor"></span></p>
+      <p class="sr-only">სკოლის მოსწავლე ბათუმიდან, DIY რობოტიკის მოყვარული. AI და 3D დიზაინი.</p>
+      <div class="tags">
+        <span class="tag">სკოლის_მოსწავლე</span>
+        <span class="tag">ბათუმი</span>
+        <span class="tag">AI</span>
+        <span class="tag">რობოტიკა</span>
+        <span class="tag">DIY</span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn" href="#projects">ნამუშევრების ნახვა</a>
+        <a class="btn ghost" href="#contact">კონტაქტი</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ჩემ შესახებ -->
+  <section id="about" class="terminal">
+    <div class="term-header" aria-hidden="true">
+      <div class="term-dots"><span></span><span></span><span></span></div>
+      <div class="term-title">about.md</div>
+    </div>
+    <div class="term-body">
+      <div class="section-head">
+        <h2>ჩემ შესახებ</h2>
+      </div>
+      <pre class="code" aria-hidden="true"><span class="k">const</span> me = {
+  name: <span class="s">"ლევან თავდგირიძე"</span>,
+  city: <span class="s">"ბათუმი"</span>,
+  school: <span class="s">"ქ. ბათუმის №6 საჯარო ფიზიკა-მათემატიკის სკოლა"</span>
+};</pre>
+      <div class="about-text">
+        <p>გამარჯობა, მე ვარ ლევან თავდგირიძე. ვსწავლობ ქალაქ ბათუმის №6 საჯარო ფიზიკა-მათემატიკის სკოლაში.</p>
+        <!-- შესავსები: კლასი ან ასაკი, რა გაინტერესებს და რას აკეთებ (2–3 წინადადება)
+        <p>...</p>
+        -->
+        <!-- შესავსები: რისი კეთება გიყვარს თავისუფალ დროს, რა გაძლევს მოტივაციას
+        <p>...</p>
+        -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ნამუშევრები -->
+  <section id="projects" class="terminal">
+    <div class="term-header" aria-hidden="true">
+      <div class="term-dots"><span></span><span></span><span></span></div>
+      <div class="term-title">projects/ — ls -la</div>
+    </div>
+    <div class="term-body">
+      <div class="section-head">
+        <h2>ნამუშევრები</h2>
+        <span class="count">3 პროექტი</span>
+      </div>
+
+      <div class="projects">
+
+        <article class="proj">
+<pre class="ascii-art" aria-hidden="true">┌─────┐
+│ O O │
+└──┬──┘
+   │   </pre>
+          <h3>Robot Eyes Assistant</h3>
+          <!-- შესავსები: რას აკეთებს, რისგან შედგება, რა ეტაპზეა -->
+          <p class="desc soon">აღწერა მალე დაემატება.</p>
+          <!-- შესავსები: ტექნოლოგია, წელი, სტატუსი
+          <ul class="meta"><li>...</li></ul>
+          -->
+        </article>
+
+        <article class="proj">
+<pre class="ascii-art" aria-hidden="true">   ╱│
+  ╱ │
+ ◆──┤
+    │
+  ══╧══</pre>
+          <h3>AI Robotic Arm</h3>
+          <!-- შესავსები: რამდენი ღერძი აქვს, რა მასალისგანაა, რას აკეთებს -->
+          <p class="desc">DIY ინდუსტრიული სტილის რობოტული მანიპულატორი.</p>
+          <ul class="meta">
+            <li>Fusion 360</li>
+            <li>3D-ბეჭდვა</li>
+            <li>NEMA 17</li>
+          </ul>
+        </article>
+
+        <article class="proj">
+<pre class="ascii-art" aria-hidden="true">┌───────┐
+│▓▓▓▓▓▓▓│
+│░░░░░░░│
+│▓▓▓▓▓▓▓│
+└───────┘</pre>
+          <h3>Local AI Server</h3>
+          <!-- შესავსები: რა მოდელები, რა ტექნიკა, რისთვის იყენებ -->
+          <p class="desc">ლოკალური AI სერვერი მინი-რეკში.</p>
+          <ul class="meta">
+            <li>Mini Rack</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- უნარები -->
+  <section id="skills" class="terminal">
+    <div class="term-header" aria-hidden="true">
+      <div class="term-dots"><span></span><span></span><span></span></div>
+      <div class="term-title">skills.json</div>
+    </div>
+    <div class="term-body">
+      <div class="section-head">
+        <h2>უნარები</h2>
+      </div>
+      <dl class="skills">
+        <!-- შესავსები: პროგრამირების ენები
+        <div><dt>პროგრამირება</dt><dd><span class="tag">...</span></dd></div>
+        -->
+        <div>
+          <dt>3D დიზაინი და ბეჭდვა</dt>
+          <!-- შესავსები: სლაისერი, პრინტერი -->
+          <dd><span class="tag">Fusion 360</span><span class="tag">3D-ბეჭდვა</span></dd>
+        </div>
+        <div>
+          <dt>ჰარდვერი</dt>
+          <!-- შესავსები: მაგ. Arduino, ESP32, სენსორები -->
+          <dd><span class="tag">NEMA 17</span></dd>
+        </div>
+        <div>
+          <dt>AI</dt>
+          <!-- შესავსები: მოდელები და ინსტრუმენტები -->
+          <dd><span class="tag">ლოკალური AI სერვერი</span></dd>
+        </div>
+        <div>
+          <dt>აკადემიური</dt>
+          <dd><span class="tag">ფიზიკა</span><span class="tag">მათემატიკა</span></dd>
+        </div>
+        <div>
+          <dt>ენები</dt>
+          <!-- შესავსები: სხვა ენები და დონე -->
+          <dd><span class="tag">ქართული</span></dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- კონტაქტი -->
+  <section id="contact" class="terminal">
+    <div class="term-header" aria-hidden="true">
+      <div class="term-dots"><span></span><span></span><span></span></div>
+      <div class="term-title">contact.sh</div>
+    </div>
+    <div class="term-body">
+      <div class="section-head">
+        <h2>კონტაქტი</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-item">
+          <div>
+            <span class="label">ელფოსტა</span>
+            <a href="mailto:tavdgiridzelevani06@gmail.com">tavdgiridzelevani06<wbr>@gmail.com</a>
+          </div>
+          <button class="copy" type="button" data-copy="tavdgiridzelevani06@gmail.com" aria-label="ელფოსტის კოპირება">კოპირება</button>
+        </div>
+        <div class="contact-item">
+          <div>
+            <span class="label">ტელეფონი</span>
+            <a href="tel:+995557770481">+995 557 770 481</a>
+          </div>
+          <button class="copy" type="button" data-copy="+995557770481" aria-label="ტელეფონის ნომრის კოპირება">კოპირება</button>
+        </div>
+      </div>
+
+      <!-- ინტერაქტიული ტერმინალი: ბრძანებები script.js-შია (COMMANDS) -->
+      <div class="shell" id="shell" hidden>
+        <div class="shell-out" id="shell-out" role="log" tabindex="0" aria-label="ტერმინალის პასუხი"></div>
+        <form class="shell-form" id="shell-form" autocomplete="off">
+          <label for="shell-in">$<span class="sr-only"> ტერმინალის ბრძანება</span></label>
+          <input id="shell-in" type="text" placeholder="help" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go">
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div>© <span id="year">2026</span> ლევან თავდგირიძე</div>
+    <div>built with <span class="mark">&lt;/&gt;</span> in batumi</div>
+  </footer>
+
+</main>
+
+<!-- ტელეფონის ფორმატი: იგივე საიტი ტელეფონის ზომის ჩარჩოში -->
+<dialog class="phone-view" id="phone-view" aria-label="საიტი ტელეფონის ფორმატში">
+  <button class="format-btn" id="to-desktop" type="button">კომპიუტერის ფორმატზე დაბრუნება</button>
+  <div class="phone" id="phone"></div>
+</dialog>
+
+<div class="sr-only" id="status" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
